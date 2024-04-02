@@ -1,4 +1,4 @@
-### ECHONET Lite summary
+### Reference
 
 [ECHONET Lite規格書](https://echonet.jp/spec_g/)
 
